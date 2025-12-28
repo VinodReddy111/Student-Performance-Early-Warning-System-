@@ -1,0 +1,13 @@
+student_id,predicted_grade,risk_level,alert_message,recommended_actions
+STU0147,37.65801372546403,🔴 High Risk,URGENT: Student predicted to score 37.7. Immediate intervention required.,Improve attendance (currently below 65%) | Focus on internal assessments
+STU0045,43.07491633948516,🔴 High Risk,URGENT: Student predicted to score 43.1. Immediate intervention required.,Improve attendance (currently below 65%) | Focus on internal assessments | Increase study hours (recommend 4-5 hours/day)
+STU0407,43.52119465429048,🔴 High Risk,URGENT: Student predicted to score 43.5. Immediate intervention required.,Improve attendance (currently below 65%) | Focus on internal assessments | Increase study hours (recommend 4-5 hours/day)
+STU0067,43.87299255533115,🔴 High Risk,URGENT: Student predicted to score 43.9. Immediate intervention required.,Focus on internal assessments
+STU0014,45.86448157573782,🔴 High Risk,URGENT: Student predicted to score 45.9. Immediate intervention required.,Improve attendance (currently below 65%) | Focus on internal assessments | Increase study hours (recommend 4-5 hours/day)
+STU0222,47.451843671046234,🔴 High Risk,URGENT: Student predicted to score 47.5. Immediate intervention required.,Improve attendance (currently below 65%) | Focus on internal assessments
+STU0185,48.38831670573614,🔴 High Risk,URGENT: Student predicted to score 48.4. Immediate intervention required.,Focus on internal assessments | Increase study hours (recommend 4-5 hours/day)
+STU0356,48.79071465723527,🔴 High Risk,URGENT: Student predicted to score 48.8. Immediate intervention required.,Improve attendance (currently below 65%) | Increase study hours (recommend 4-5 hours/day)
+STU0161,49.36136154886286,🔴 High Risk,URGENT: Student predicted to score 49.4. Immediate intervention required.,Improve attendance (currently below 65%) | Increase class participation and engagement
+STU0038,49.57052961754923,🔴 High Risk,URGENT: Student predicted to score 49.6. Immediate intervention required.,Improve attendance (currently below 65%) | Increase study hours (recommend 4-5 hours/day)
+STU0209,49.59321411316737,🔴 High Risk,URGENT: Student predicted to score 49.6. Immediate intervention required.,Focus on internal assessments
+STU0102,49.60975654994076,🔴 High Risk,URGENT: Student predicted to score 49.6. Immediate intervention required.,Focus on internal assessments

@@ -1,0 +1,9 @@
+{
+    "best_model_name": "Linear Regression",
+    "metrics": {
+        "train_r2": 0.6820005647141578,
+        "test_r2": 0.6905114012339808,
+        "test_rmse": 5.477975778152086,
+        "test_mae": 4.455287245591305
+    }
+}
